@@ -1,4 +1,4 @@
-<h1 align="center">hey, I'm Adan 👋</h1>
+<h1 align="center">Hey, I'm Adan 👋</h1>
 <h3 align="center">aspiring data engineer · turning messy data into clean pipelines 🛠️</h3>
 
 <p align="center">
